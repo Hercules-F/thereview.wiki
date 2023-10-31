@@ -98,3 +98,38 @@ O usuário conclui o processo de cadastro e ativa sua conta por meio de um e-mai
 * **Descrição:** Os usuários podem optar por excluir permanentemente seus perfis na plataforma.
 * **Garantia de Sucesso:** O usuário confirma a exclusão de seu perfil, ciente de que todas as informações associadas a sua conta serão removidas permanentemente.
 
+# Casos de uso informais
+
+### 1. **Recuperação de Senha Esquecida:**
+
+- **Descrição:**: Os usuários podem esquecer suas senhas e precisam de um processo de recuperação. Isso não é coberto nos casos de uso principais.
+- **Fluxo:**
+  O usuário clica na opção "Esqueci minha senha" na tela de login.
+  O sistema solicita que o usuário insira seu endereço de e-mail.
+  Um e-mail de recuperação de senha é enviado para o endereço fornecido.
+  O usuário segue o link no e-mail, define uma nova senha e pode fazer login com a nova senha.
+
+### 2. **Denúncia de Conteúdo Inapropriado:**
+
+- Descrição: Os usuários podem encontrar conteúdo inapropriado na plataforma e desejam denunciá-lo para os administradores.
+- Fluxo:
+O usuário encontra conteúdo inapropriado e clica em um botão "Denunciar".
+O sistema solicita uma breve descrição da denúncia.
+A denúncia é enviada para os administradores para análise.
+Os administradores revisam a denúncia e tomam medidas apropriadas.
+
+## 3. **Problemas Técnicos não Especificados:**
+
+- Descrição: Os usuários podem enfrentar problemas técnicos não especificados que não estão cobertos nos casos de uso principais.
+- Fluxo:
+O usuário entra em contato com o suporte técnico.
+O suporte coleta informações sobre o problema e tenta solucioná-lo.
+Se o problema não puder ser resolvido imediatamente, ele é encaminhado para a equipe de desenvolvimento para investigação e correção.
+
+## 4. **Comentários de Usuários Sobre Recursos:**
+
+- Descrição: Os usuários podem fornecer feedback sobre recursos que gostariam de ver adicionados ou melhorados na plataforma.
+- Fluxo:
+Os usuários têm a opção de fornecer feedback sobre recursos em uma seção dedicada do site.
+A equipe de desenvolvimento revisa os comentários dos usuários e considera as sugestões para futuras atualizações.
+
