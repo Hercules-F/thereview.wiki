@@ -1,4 +1,5 @@
-## Lista de categorias
+# modelo de domínio
+> ## Lista de categorias
 
 | Categorias | Exemplos |
 |---|---|
@@ -11,3 +12,5 @@
 | Local de transação; local de serviço | Ambiente virtual |
 | Sistemas colaboradores | Sistemas bancários de crédito |
 | Instrumentos financeiros | Linha de crédito, transações bancárias |
+
+> ## Modelo de domínio
