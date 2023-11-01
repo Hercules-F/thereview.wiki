@@ -1,4 +1,4 @@
-# modelo de domínio
+# Modelo de domínio
 > ## Lista de categorias
 
 | Categorias | Exemplos |
