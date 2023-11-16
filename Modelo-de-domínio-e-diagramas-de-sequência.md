@@ -14,3 +14,8 @@
 | Instrumentos financeiros | Linha de crédito, transações bancárias |
 
 > ## Modelo de domínio
+
+> ## Diagrama de Sequência 
+
+![]()
+
