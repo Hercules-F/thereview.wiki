@@ -1,5 +1,16 @@
 # Equipe
 ## Wictor Sousa
-> * Programador.
-> * Responsável pelo desenvolvimento do sistema.
-> * Responsável pela manutenção do sistema.
+* Programador.
+* Responsável pelo desenvolvimento do sistema.
+* Responsável pela manutenção do sistema.
+
+## Hércules Ferreira
+* Responsável pela visão de negócio.
+* Responsável por elaborar casos de uso.
+* Define funcionalidades.
+* Responsável por elaborar interfaces da aplicação.  
+
+## Diogo Torres
+* Responsável por elaborar casos de uso.
+* Responsável por elaborar interfaces da aplicação.
+* Responsável por elaborar politicas a serem seguidas pelo usuário.
