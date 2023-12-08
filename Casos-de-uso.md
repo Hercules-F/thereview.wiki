@@ -1,6 +1,6 @@
 # Casos de uso completos
 
-### 1. **Realizar Cadastro na Plataforma**
+### 1. **Realizar Cadastro na Plataforma** - CDU0001
 * **Pré-Requisito:** O usuário deve acessar a página inicial da plataforma "thereview."
 * **Ator Principal:** Novo usuário interessado em usar "thereview."
 * **Interessados:**
@@ -19,7 +19,7 @@
 * **Fluxo Alternativo:**
     - Se o usuário inserir informações incorretas ou um endereço de e-mail inválido, o sistema exibirá uma mensagem de erro e solicitará que ele corrija os campos relevantes antes de prosseguir.
 
-### 2. **Editar Perfil:** 
+### 2. **Editar Perfil:** - CDU0002
 * **Pré-Requisito:**
     - O usuário deve estar registrado e logado na plataforma "thereview."
 * **Ator Principal:**
@@ -38,7 +38,7 @@
 * **Fluxo Alternativo:**
     - Se o usuário tentar fazer alterações que não são permitidas (por exemplo, tentar alterar um endereço de e-mail já existente), o sistema exibirá uma mensagem de erro e instruirá o usuário a fazer as correções necessárias.
 
-### 3. **Publicar um Review:**
+### 3. **Publicar um Review:** - CDU0003
 * **Pré-Requisitos:**
     - O usuário deve estar registrado e logado na plataforma "thereview".
 * **Ator Principal:**
@@ -56,7 +56,7 @@
 * **Fluxo Alternativo:**
     - O usuário pode inserir dados que não são aceitos pelo sistema. Como por exemplo palavras de baixo calão, termos ofensivos, arquivos que contenham conteúdo explicito ou algo relacionado a tais casos. O sistema irá exibir uma mensagem de erro indicando o(os) campo(os )que o usuário precisa alterar para que a publicação possa ser processada.
 
-### 4. **Excluir Perfil:**
+### 4. **Excluir Perfil:** - CDU0004
 * **Pré-Requisitos:**
     - O usuário deve estar registrado e logado na plataforma "thereview".
 * **Ator Principal:**
@@ -100,7 +100,7 @@ O usuário conclui o processo de cadastro e ativa sua conta por meio de um e-mai
 
 # Casos de uso informais
 
-### 1. **Recuperação de Senha Esquecida:**
+### 1. **Recuperação de Senha Esquecida:** - CDU0012
 
 - **Descrição:**: Os usuários podem esquecer suas senhas e precisam de um processo de recuperação. Isso não é coberto nos casos de uso principais.
 - **Fluxo:**
@@ -109,7 +109,7 @@ O usuário conclui o processo de cadastro e ativa sua conta por meio de um e-mai
   Um e-mail de recuperação de senha é enviado para o endereço fornecido.
   O usuário segue o link no e-mail, define uma nova senha e pode fazer login com a nova senha.
 
-### 2. **Denúncia de Conteúdo Inapropriado:**
+### 2. **Denúncia de Conteúdo Inapropriado:** - CDU0013
 
 - Descrição: Os usuários podem encontrar conteúdo inapropriado na plataforma e desejam denunciá-lo para os administradores.
 - Fluxo:
@@ -118,7 +118,7 @@ O sistema solicita uma breve descrição da denúncia.
 A denúncia é enviada para os administradores para análise.
 Os administradores revisam a denúncia e tomam medidas apropriadas.
 
-## 3. **Problemas Técnicos não Especificados:**
+## 3. **Problemas Técnicos não Especificados:** - CDU0014
 
 - Descrição: Os usuários podem enfrentar problemas técnicos não especificados que não estão cobertos nos casos de uso principais.
 - Fluxo:
@@ -126,7 +126,7 @@ O usuário entra em contato com o suporte técnico.
 O suporte coleta informações sobre o problema e tenta solucioná-lo.
 Se o problema não puder ser resolvido imediatamente, ele é encaminhado para a equipe de desenvolvimento para investigação e correção.
 
-## 4. **Comentários de Usuários Sobre Recursos:**
+## 4. **Comentários de Usuários Sobre Recursos:** - CDU0015
 
 - Descrição: Os usuários podem fornecer feedback sobre recursos que gostariam de ver adicionados ou melhorados na plataforma.
 - Fluxo:
