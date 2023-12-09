@@ -21,3 +21,9 @@
 * Responsável por elaborar lista de riscos.
 * Assistência no desenvolvimento da visão de negócio.
 
+## Jaíres Maciel de Macêdo
+* Responsável por elaborar politicas a serem seguidas pelo usuário.
+* Responsável por elaborar casos de uso.
+* Assistência no desenvolvimento da visão de negócio.
+
+
